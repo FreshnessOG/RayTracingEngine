@@ -1,0 +1,8 @@
+# ninja log v6
+8	708	7891871565991708	RayTracerTest/CMakeFiles/RayTracerTest.dir/RayTracerTest.cpp.obj	2f742cae1bd1036d
+709	993	7891871573002912	RayTracerTest/RayTracerTest.exe	3e30529867127db8
+5	268	7891873061699770	build.ninja	bc1683d0fcb1ec7c
+34	289	7891873061699770	build.ninja	bc1683d0fcb1ec7c
+37	56	7891873063488283	clean	ca20ad35778315c3
+24	509	7891873100373561	RayTracerTest/CMakeFiles/RayTracerTest.dir/main.cc.obj	53b7d610d823f78e
+510	649	7891873105237005	RayTracerTest/RayTracerTest.exe	f272d0aa3f2a9619

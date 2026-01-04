@@ -1,0 +1,3 @@
+C:/Users/justi/OneDrive/Documents/GitHub/RayTracerTest/RayTracerTest/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/justi/OneDrive/Documents/GitHub/RayTracerTest/RayTracerTest/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/justi/OneDrive/Documents/GitHub/RayTracerTest/RayTracerTest/build/RayTracerTest/CMakeFiles/RayTracerTest.dir
